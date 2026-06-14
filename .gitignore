@@ -1,0 +1,33 @@
+# data (large + license-restricted redistribution)
+data/raw/
+data/interim/
+
+# env / secrets
+.env
+.venv/
+venv/
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.claude/
+CLAUDE.md
+
+# linkedin / personal drafts + scratch (not part of the project)
+LINKEDIN_POST.md
+LINKEDIN_IMAGE.html
+LINKEDIN_IMAGE.png
+LINKEDIN_*
+*_preview.png
+NOTES.md
+TODO.md
+scratch/
+
+# lockfiles
+poetry.lock
+Pipfile.lock

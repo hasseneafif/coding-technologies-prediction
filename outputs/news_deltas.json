@@ -1,0 +1,401 @@
+{
+  "Rust": {
+    "tech": "Rust",
+    "momentum": 1,
+    "confidence": 0.8,
+    "rationale": "Multiple significant releases and ecosystem growth indicate strong adoption.",
+    "delta": 0.04
+  },
+  "DuckDB": {
+    "tech": "DuckDB",
+    "momentum": 1,
+    "confidence": 0.7,
+    "rationale": "New features and integrations suggest increasing traction in analytics.",
+    "delta": 0.035
+  },
+  "Go": {
+    "tech": "Go",
+    "momentum": 0,
+    "confidence": 0.5,
+    "rationale": "Mixed signals with no strong indicators of growth or decline.",
+    "delta": 0.0
+  },
+  "Podman": {
+    "tech": "Podman",
+    "momentum": 1,
+    "confidence": 0.6,
+    "rationale": "Positive user experiences and upcoming releases suggest growing adoption.",
+    "delta": 0.03
+  },
+  "AWS": {
+    "tech": "AWS",
+    "momentum": 1,
+    "confidence": 0.9,
+    "rationale": "Continuous innovation and new features indicate strong momentum.",
+    "delta": 0.045
+  },
+  "Vite": {
+    "tech": "Vite",
+    "momentum": 1,
+    "confidence": 0.7,
+    "rationale": "Acquisition by Cloudflare and performance comparisons suggest increasing relevance.",
+    "delta": 0.035
+  },
+  "Kubernetes": {
+    "tech": "Kubernetes",
+    "momentum": 1,
+    "confidence": 0.8,
+    "rationale": "Ongoing enhancements and integrations indicate strong adoption momentum.",
+    "delta": 0.04
+  },
+  "TypeScript": {
+    "tech": "TypeScript",
+    "momentum": 1,
+    "confidence": 0.8,
+    "rationale": "Major updates and integrations with Microsoft tools suggest continued growth.",
+    "delta": 0.04
+  },
+  "FastAPI": {
+    "tech": "FastAPI",
+    "momentum": -1,
+    "confidence": 0.6,
+    "rationale": "Recent vulnerabilities and security concerns may hinder adoption.",
+    "delta": -0.03
+  },
+  "Redis": {
+    "tech": "Redis",
+    "momentum": 0,
+    "confidence": 0.5,
+    "rationale": "Mixed headlines with no clear direction for growth or decline.",
+    "delta": 0.0
+  },
+  "Zig": {
+    "tech": "Zig",
+    "momentum": -1,
+    "confidence": 0.5,
+    "rationale": "Negative comments from leadership and lack of significant developments suggest headwinds.",
+    "delta": -0.025
+  },
+  "Supabase": {
+    "tech": "Supabase",
+    "momentum": 1,
+    "confidence": 0.9,
+    "rationale": "Significant funding and valuation growth indicate strong market interest.",
+    "delta": 0.045
+  },
+  "Hugging Face Transformers": {
+    "tech": "Hugging Face Transformers",
+    "momentum": -1,
+    "confidence": 0.7,
+    "rationale": "Critical vulnerabilities reported may impact trust and adoption.",
+    "delta": -0.035
+  },
+  "Terraform": {
+    "tech": "Terraform",
+    "momentum": 0,
+    "confidence": 0.5,
+    "rationale": "Stable but mixed signals with no clear growth or decline.",
+    "delta": 0.0
+  },
+  "PostgreSQL": {
+    "tech": "PostgreSQL",
+    "momentum": 0,
+    "confidence": 0.5,
+    "rationale": "Stable presence with no significant changes indicating strong momentum.",
+    "delta": 0.0
+  },
+  "Cloudflare": {
+    "tech": "Cloudflare",
+    "momentum": 0,
+    "confidence": 0.7,
+    "rationale": "Mixed signals with layoffs and acquisitions but stable revenue.",
+    "delta": 0.0
+  },
+  "Python": {
+    "tech": "Python",
+    "momentum": -1,
+    "confidence": 0.5,
+    "rationale": "Negative headlines about security issues overshadow any positive developments.",
+    "delta": -0.025
+  },
+  "Next.js": {
+    "tech": "Next.js",
+    "momentum": 0,
+    "confidence": 0.6,
+    "rationale": "Performance improvements noted but overshadowed by security vulnerabilities.",
+    "delta": 0.0
+  },
+  "Lua": {
+    "tech": "Lua",
+    "momentum": -1,
+    "confidence": 0.2,
+    "rationale": "Lack of relevant technology news indicates stagnation.",
+    "delta": -0.01
+  },
+  "React": {
+    "tech": "React",
+    "momentum": -1,
+    "confidence": 0.1,
+    "rationale": "Headlines unrelated to technology adoption suggest declining interest.",
+    "delta": -0.005
+  },
+  "Svelte": {
+    "tech": "Svelte",
+    "momentum": -1,
+    "confidence": 0.1,
+    "rationale": "Headlines focus on unrelated topics, indicating low momentum.",
+    "delta": -0.005
+  },
+  "Deno": {
+    "tech": "Deno",
+    "momentum": -1,
+    "confidence": 0.6,
+    "rationale": "Negative headlines about malware distribution indicate strong headwinds.",
+    "delta": -0.03
+  },
+  "Docker": {
+    "tech": "Docker",
+    "momentum": 0,
+    "confidence": 0.5,
+    "rationale": "Some positive developments but overshadowed by broader industry challenges.",
+    "delta": 0.0
+  },
+  "SQL": {
+    "tech": "SQL",
+    "momentum": 0,
+    "confidence": 0.6,
+    "rationale": "Mixed signals with some positive developments but also security concerns.",
+    "delta": 0.0
+  },
+  "SQLite": {
+    "tech": "SQLite",
+    "momentum": 0,
+    "confidence": 0.4,
+    "rationale": "Lack of significant news indicates neutral momentum.",
+    "delta": 0.0
+  },
+  "Kotlin": {
+    "tech": "Kotlin",
+    "momentum": 0,
+    "confidence": 0.5,
+    "rationale": "Some positive developments but overshadowed by competition.",
+    "delta": 0.0
+  },
+  "Elasticsearch": {
+    "tech": "Elasticsearch",
+    "momentum": -1,
+    "confidence": 0.5,
+    "rationale": "OpenSearch gaining traction suggests a decline in Elasticsearch's momentum.",
+    "delta": -0.025
+  },
+  "Assembly": {
+    "tech": "Assembly",
+    "momentum": -1,
+    "confidence": 0.1,
+    "rationale": "Headlines unrelated to technology adoption suggest declining interest.",
+    "delta": -0.005
+  },
+  "Elixir": {
+    "tech": "Elixir",
+    "momentum": 0,
+    "confidence": 0.3,
+    "rationale": "Lack of relevant technology news indicates neutral momentum.",
+    "delta": 0.0
+  },
+  "Erlang": {
+    "tech": "Erlang",
+    "momentum": -1,
+    "confidence": 0.5,
+    "rationale": "Security vulnerabilities indicate strong headwinds.",
+    "delta": -0.025
+  },
+  "Blazor": {
+    "tech": "Blazor",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Mixed signals with no clear trend in adoption.",
+    "delta": 0.0
+  },
+  "ClickHouse": {
+    "tech": "ClickHouse",
+    "momentum": 1,
+    "confidence": 1,
+    "rationale": "Strong revenue growth and new partnerships indicate momentum.",
+    "delta": 0.05
+  },
+  "Snowflake": {
+    "tech": "Snowflake",
+    "momentum": 1,
+    "confidence": 1,
+    "rationale": "Multiple announcements and innovations suggest strong adoption.",
+    "delta": 0.05
+  },
+  "Apache Kafka": {
+    "tech": "Apache Kafka",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "No significant trends or shifts noted in recent headlines.",
+    "delta": 0.0
+  },
+  "Ansible": {
+    "tech": "Ansible",
+    "momentum": 1,
+    "confidence": 1,
+    "rationale": "Focus on AI integration and enterprise automation indicates growth.",
+    "delta": 0.05
+  },
+  "JavaScript": {
+    "tech": "JavaScript",
+    "momentum": -1,
+    "confidence": 1,
+    "rationale": "Security issues and attacks suggest a decline in trust and usage.",
+    "delta": -0.05
+  },
+  "npm": {
+    "tech": "npm",
+    "momentum": -1,
+    "confidence": 1,
+    "rationale": "Multiple security breaches indicate a strong headwind.",
+    "delta": -0.05
+  },
+  "Node.js": {
+    "tech": "Node.js",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Mixed signals with no clear trend in adoption.",
+    "delta": 0.0
+  },
+  "MySQL": {
+    "tech": "MySQL",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Stable updates but no strong indicators of growth or decline.",
+    "delta": 0.0
+  },
+  "Java": {
+    "tech": "Java",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Stable but no significant momentum or decline observed.",
+    "delta": 0.0
+  },
+  "C#": {
+    "tech": "C#",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Stable updates but no strong indicators of growth or decline.",
+    "delta": 0.0
+  },
+  "Microsoft SQL Server": {
+    "tech": "Microsoft SQL Server",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Stable updates but no strong indicators of growth or decline.",
+    "delta": 0.0
+  },
+  "C++": {
+    "tech": "C++",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Stable but no significant momentum or decline observed.",
+    "delta": 0.0
+  },
+  "Bash/Shell": {
+    "tech": "Bash/Shell",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Stable but no significant momentum or decline observed.",
+    "delta": 0.0
+  },
+  "C": {
+    "tech": "C",
+    "momentum": 0,
+    "confidence": 0,
+    "rationale": "Stable but no significant momentum or decline observed.",
+    "delta": 0.0
+  },
+  "Microsoft Azure": {
+    "tech": "Microsoft Azure",
+    "momentum": 1,
+    "confidence": 0.8,
+    "rationale": "Strong AI and cloud integration announcements indicate a surge in adoption.",
+    "delta": 0.04
+  },
+  "Homebrew": {
+    "tech": "Homebrew",
+    "momentum": -1,
+    "confidence": 0.5,
+    "rationale": "Recent headlines suggest a lack of significant developments and potential security concerns.",
+    "delta": -0.025
+  },
+  "MongoDB": {
+    "tech": "MongoDB",
+    "momentum": 1,
+    "confidence": 0.9,
+    "rationale": "Strong focus on enterprise AI capabilities and positive stock performance signal growth.",
+    "delta": 0.045
+  },
+  "Google Cloud": {
+    "tech": "Google Cloud",
+    "momentum": 1,
+    "confidence": 0.7,
+    "rationale": "Strategic partnerships and hiring for AI deployment indicate strong growth momentum.",
+    "delta": 0.035
+  },
+  "PHP": {
+    "tech": "PHP",
+    "momentum": -1,
+    "confidence": 0.6,
+    "rationale": "Security issues and performance concerns suggest a decline in interest.",
+    "delta": -0.03
+  },
+  "MariaDB": {
+    "tech": "MariaDB",
+    "momentum": 0,
+    "confidence": 0.4,
+    "rationale": "Limited recent news and mixed signals about its relevance in the market.",
+    "delta": 0.0
+  },
+  "jQuery": {
+    "tech": "jQuery",
+    "momentum": -1,
+    "confidence": 0.5,
+    "rationale": "Lack of relevant updates and ongoing decline in usage signal a headwind.",
+    "delta": -0.025
+  },
+  "ASP.NET": {
+    "tech": "ASP.NET",
+    "momentum": 1,
+    "confidence": 0.6,
+    "rationale": "New updates and community engagement suggest a positive trend.",
+    "delta": 0.03
+  },
+  "NumPy": {
+    "tech": "NumPy",
+    "momentum": 0,
+    "confidence": 0.5,
+    "rationale": "Stable but unspectacular growth with no strong signals for change.",
+    "delta": 0.0
+  },
+  "Yarn": {
+    "tech": "Yarn",
+    "momentum": 0,
+    "confidence": 0.3,
+    "rationale": "Recent headlines are unrelated to technology adoption.",
+    "delta": 0.0
+  },
+  "Pandas": {
+    "tech": "Pandas",
+    "momentum": 0,
+    "confidence": 0.4,
+    "rationale": "Stable usage but overshadowed by emerging alternatives like Polars.",
+    "delta": 0.0
+  },
+  "Angular": {
+    "tech": "Angular",
+    "momentum": 1,
+    "confidence": 0.7,
+    "rationale": "Recent updates and renewed interest in the framework indicate positive momentum.",
+    "delta": 0.035
+  }
+}

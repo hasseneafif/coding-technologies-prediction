@@ -1,0 +1,8 @@
+{
+  "n_sims": 20000,
+  "seed": 42,
+  "last_survey_year": 2025,
+  "horizon_year": 2028,
+  "n_techs": 101,
+  "news_adjusted": false
+}
