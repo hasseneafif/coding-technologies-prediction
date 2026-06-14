@@ -28,6 +28,11 @@ NOTES.md
 TODO.md
 scratch/
 
+# local-only helper scripts + notes (kept out of the repo)
+make_image.py
+make_dashboard.py
+DATA.md
+
 # lockfiles
 poetry.lock
 Pipfile.lock
